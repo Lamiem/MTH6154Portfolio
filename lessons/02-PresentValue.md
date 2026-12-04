@@ -260,7 +260,11 @@ Even though a perpetuity pays forever, its present value is finite and depends h
 
 [My present value spreadsheet](../spreadsheets/02-PresentValue.xlsx)
 
-This sheet works out the present value of returns, net present value, and internal rate of return for an investment, starting with a £5,000 cash outflow for bakery equipment, and tells you whether it beats the market rate. You can adjust the market interest rate and each year's cash flow in the yellow cells to test different scenarios. Look at the present value, net present value, internal rate of return, investment decision, and the net present value chart as you tweak these inputs. The chart shows that net present value drops as interest rates rise, crossing zero right at the internal rate of return.  
+My spreadsheet works out the present value, net present value, and internal rate of return for an investment using my Week 2 bakery equipment example. The yellow cells are my inputs: a 6% market interest rate and my cash flows over time, starting with −£5,000 at Year 0, followed by £2,000 in Year 1 and £4,000 in Year 2 (with £0 in Years 3 to 5).
+
+My green output cells show a present value of returns of £5,446.78, a net present value (NPV) of £446.78, and an internal rate of return (IRR) of 11.65%. Because my IRR of 11.65% is higher than the 6% market interest rate (and my NPV is positive), the decision cell shows "Good investment".
+
+Below the outputs, the table and chart plot the NPV as the interest rate rises from 0% to 20%. Looking at the chart, I can see that my NPV falls as the interest rate increases, crossing £0 right at the 11.65% internal rate of return. One limitation is that the cash flow table is fixed for 5 years, so adding cash flows beyond Year 5 would mean inserting rows and updating the formulas manually.
 
 
 
