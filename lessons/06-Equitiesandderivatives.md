@@ -18,16 +18,15 @@ Using this result, I can find probabilities for $S_n$ directly using the standar
 
 $$\mathbb{P}(S_n \le x) = \Phi\left(\frac{\ln x - n\mu}{\sqrt{n}\,\sigma}\right)$$
 
-### 2. Shares  (from section 5.1 of lecture notes)
+### 2. Shares (from section 5.1 of lecture notes)
 
-Owning a share (or stock) means owning a small slice of a company. I write $S(t)$ for the share price at time $t$, which behaves randomly over time. Today's price $S(0)$ is known, while any future price $S(T)$ is uncertain. Although some shares pay dividends, I stick to non dividend paying shares so that the only way to make money from holding one is through the share price changing. Using the frictionless market hypothesis from earlier in the course, I make these standard assumptions:
+Owning a share (or stock) means owning a small slice of a company. I write $S(t)$ for the share price at time $t$, which behaves randomly over time. Today's price $S(0)$ is known, while any future price $S(T)$ is uncertain. Although some shares pay dividends, I stick to non-dividend paying shares so that the only way to make money from holding one is through the share price changing. Using the frictionless market hypothesis from earlier in the course, I make these standard assumptions:
 
 * I can buy or sell shares in any amount (even fractional amounts) at any time with zero transaction costs.
 * There is no bid-ask spread, meaning the buying and selling price of a share at any given moment is identical.
 * I can short-sell, which means borrowing a share to sell it now and buying it back later to return it (basically holding a negative number of shares, allowing me to profit if the price falls).
 
 Finally, an investor's portfolio can hold both shares and risk-free cash (a zero-coupon bond or a bank account), which sets up how I price forwards next.
-
 
 ### 3. Forwards (from section 5.2 of lecture notes)
 
@@ -98,7 +97,7 @@ At $T = 0.5$, the contract settles at $F = 122.42$, and the profit depends on th
 
 ## Solved exercises
 
-### Exercise 3
+### Exercise 3 (From Coursework 6 Sheet)
 
 **Question:** Write down an expression of put-call parity if interest is continuously compounded.
 
@@ -136,7 +135,7 @@ $$C + Ke^{-rT} = P + S(0)$$
 
 which can also be written as $C - P = S(0) - Ke^{-rT}$.
 
-### Exercise 4
+### Exercise 4 (From Coursework 6 Sheet)
 
 **Question:** A stock is trading at £12, and European call and put options on it with maturity $T = 10$ and strike $K = 30$ cost £12.5 and £14.5 respectively. Assuming continuous compounding, use put-call parity to deduce the current interest rate.
 
