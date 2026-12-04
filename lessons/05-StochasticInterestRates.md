@@ -26,7 +26,6 @@ If I instead put in fixed amounts $P_i$ every year, the balance $A_n$ builds up 
 
 ## My example
 
-
 Suppose I deposit £2,000 into a bank account for $n = 4$ years. The annual interest rate $R$ stays fixed over the 4 years, but is uncertain and follows this probability distribution:
 
 $$R = \begin{cases} 0.03 & \text{with probability } 0.25 \\ 0.05 & \text{with probability } 0.50 \\ 0.08 & \text{with probability } 0.25 \end{cases}$$
@@ -159,18 +158,17 @@ $$\mathbb{E}(\exp(R)) = 0.3 e^{0.03} + 0.7 e^{0.035} \approx 0.3(1.030455) + 0.7
 
 **(d) Should $\mathbb{E}(\exp(R))$ not be the same as $\exp(\mathbb{E}(R))$?**
 
-No, they shouldn't be the same. Because $e^x$ curves upwards, $\mathbb{E}(\exp(R))$ will be larger than $\exp(\mathbb{E}(R))$ whenever $R$ is random, and here the two values are very close (about $0.000003$ apart) simply because $R$ has such a small spread, making the difference look tiny even though it is still positive. This is the same idea from Section 4.1 of my summary, where the expected accumulated value is higher than the value calculated using the mean interest rate.
+No, they shouldn't be the same. Because $e^x$ curves upwards, $\mathbb{E}(\exp(R))$ will be larger than $\exp(\mathbb{E}(R))$ whenever $R$ is random, and here the two values are very close (about $0.000003$ apart) simply because $R$ has such a small spread, making the difference look tiny even though it is still positive. This is the same idea from Section 1 of my summary, where the expected accumulated value is higher than the value calculated using the mean interest rate.
 
-
-## Spreadsheets
+## Spreadsheet
 
 [05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx)
 
 My spreadsheet works out the expected value and spread of a deposit after $n$ years when the interest rate is random rather than fixed. The yellow cells are my inputs: a £2,000 deposit, 4 years, and three possible interest rates (3% with probability 0.25, 5% with probability 0.5, and 8% with probability 0.25).
- 
- In the scenario table, I work out the growth factor $(1+R)^n$ and its square $(1+R)^{2n}$ for each rate, then multiply both by their probabilities so the totals row gives me the expected growth factor $E(S_n) = 1.2293$ and the expected value of its square $E(S_n^2) = 1.5182$. My green output cells show an expected rate of 5.25%, a variance of 0.007091 and standard deviation of 0.084208 for the growth factor, an expected final deposit of £2,458.51 (with a standard deviation of £168.42), and a deposit of £2,454.25 at the 5.25% average rate. The £4.26 gap between those last two numbers shows the inequality from my summary: the expected payout from a random rate is at least as big as what I get from plugging in the average interest rate.
- 
- To check my work, the sheet compares the rounded expected deposit against my £2,458.51 example answer and displays "OK" because they match. One limitation I noticed is that the model uses one random rate across all $n$ years and the scenario table has exactly three rows, so adding more scenarios means inserting rows and updating the formulas manually.
+
+In the scenario table, I work out the growth factor $(1+R)^n$ and its square $(1+R)^{2n}$ for each rate, then multiply both by their probabilities so the totals row gives me the expected growth factor $E(S_n) = 1.2293$ and the expected value of its square $E(S_n^2) = 1.5182$. My green output cells show an expected rate of 5.25%, a variance of 0.007091 and standard deviation of 0.084208 for the growth factor, an expected final deposit of £2,458.51 (with a standard deviation of £168.42), and a deposit of £2,454.25 at the 5.25% average rate. The £4.26 gap between those last two numbers shows the inequality from my summary: the expected payout from a random rate is at least as big as what I get from plugging in the average interest rate.
+
+To check my work, the sheet compares the rounded expected deposit against my £2,458.51 example answer and displays "OK" because they match. One limitation I noticed is that the model uses one random rate across all $n$ years and the scenario table has exactly three rows, so adding more scenarios means inserting rows and updating the formulas manually.
 
 
 
