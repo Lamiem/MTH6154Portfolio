@@ -173,3 +173,14 @@ $$r = -\frac{1}{10} \ln\left(\frac{7}{15}\right) = \frac{1}{10} \ln\left(\frac{1
 **Answer:** The current continuously compounded interest rate is about 7.62% per annum.
 
 ## Spreadsheet
+
+[06-EquitiesDerivatives.xlsx](../spreadsheets/06-EquitiesDerivatives.xlsx)
+
+My spreadsheet works out the fair forward price of a share and shows the payoffs for a forward, a call option, and a put option at expiry. The yellow cells are my inputs: the current share price $S(0)$, the interest rate, the time to expiry $T$, the strike price $K$, and the start and step values for my share-price table.
+
+In the forward price block, I find the discount factor $D(T)$ and use it to get the forward price $F = S(0)/D(T)$. It also compares the upfront cost of Portfolio A (buying the share today) and Portfolio B (entering a long forward plus depositing cash in the bank), showing a difference of 0 because of the law of one price.
+
+In the payoff table, each row checks a different share price at expiry $S(T)$ and calculates the profit on a long forward ($S(T) - F$), the profit on a short forward ($F - S(T)$), and the payoffs for a call and a put. Looking at the numbers, the forward profits go up and down evenly around $F$, while the options never go below zero. The call only pays out when the share price is above the strike $K$, and the put only pays out when it is below $K$.
+
+To check my work, the sheet compares my forward price to my example answer of £122.42. One limitation is that the table only shows the option payoffs at expiry (it does not include the upfront option prices), and it only covers a fixed range of share prices.
+
