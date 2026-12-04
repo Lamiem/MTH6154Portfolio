@@ -172,3 +172,5 @@ to the nearest penny. (I kept unrounded values on my calculator in the intermedi
 So the purchase price of the bond is £111.68 (above par because the 8% coupon rate is higher than the 6% yield, even after missing the imminent coupon).
 
 ## Spreadsheet
+
+[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx)
