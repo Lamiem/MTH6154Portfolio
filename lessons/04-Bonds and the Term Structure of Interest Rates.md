@@ -174,3 +174,10 @@ So the purchase price of the bond is £111.68 (above par because the 8% coupon r
 ## Spreadsheet
 
 [04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx)
+
+My spreadsheet prices a 3-year coupon bond from my Week 4 example using spot interest rates. The yellow cells are my inputs: a £20,000 face value, a 5% coupon rate, a £20,000 redemption amount, 3 years, and spot rates of 4%, 4.5%, and 5%.
+
+In the year-by-year table, I calculate the cash flow I get each year (£1,000 in years 1 and 2, and £21,000 in year 3), the discount factor for each year from its spot rate, and the present value of each payment. My green output cells show a bond price of £20,017.86, a yield (IRR) of 4.97% (the interest rate I earn if I buy at this price), and a price equal to 100.09% of face value. The bottom table works out my one-year forward interest rates for each year (4.00%, 5.00%, and 6.01%) from the spot rates.
+
+To check my answer, the sheet compares the rounded price against my £20,017.86 example price and shows "OK" when the difference is 0. One limitation I noticed is that the cash flow table is fixed for 3 years, so changing my Years input does not add or remove rows.
+
