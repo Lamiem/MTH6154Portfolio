@@ -2,7 +2,7 @@
 
 [Back to contents](../README.md)
 
-## My Summary
+## Summary
 
 ### 1. Fixed interest rate model
 
