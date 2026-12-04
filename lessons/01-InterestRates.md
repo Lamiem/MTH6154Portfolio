@@ -237,4 +237,8 @@ Compounding continuously gives a noticeably bigger total than annual compounding
 
 [My interest rate spreadsheet](../spreadsheets/01-InterestRates.xlsx)
 
-This sheet compares how an initial sum of money grows over time under simple, compound, and continuous interest. To use it, simply update the yellow input cells with your own principal, interest rate, time period, compounding frequency, and inflation rate. Once updated, check the resulting amounts at the end of the period, the effective annual rate, the real interest rate after inflation, and the chart. It clearly shows how closely matched compound and continuous interest are over time compared to simple interest.
+This spreadsheet compares how an initial sum of money grows over time under simple, compound, and continuous interest using my Week 1 example. The yellow cells are my inputs: a £3,500 principal, a 5% annual rate, 4 years, 12 compounding periods per year (monthly), and a 3% inflation rate.
+
+My green output cells show the three final amounts after 4 years: £4,273.13 with monthly compounding, £4,274.91 with continuous compounding, and £4,200.00 with simple interest. They also work out my effective annual rate of 5.12% (the actual yearly rate I earn after monthly compounding) and my real interest rate of 2.05% after taking inflation into account.
+
+Below that, the table and chart track my money each year from Year 0 to Year 4. Looking at the chart, I can see that monthly and continuous compounding stay very close together and curve upwards, while simple interest grows in a straight line and falls behind. One limitation is that the table and chart are fixed for 4 years, so changing my Years input updates the green answers but does not add or remove rows in the table.
