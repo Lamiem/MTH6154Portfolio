@@ -164,3 +164,5 @@ No, they shouldn't be the same. Because $e^x$ curves upwards, $\mathbb{E}(\exp(R
 
 ## Spreadsheets
 
+
+
