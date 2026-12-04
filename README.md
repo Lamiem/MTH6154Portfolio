@@ -22,11 +22,10 @@ module MTH6154 Financial Mathematics I.
 
 I used Claude (an AI assistant) as a study helper throughout this portfolio. I used it to:
 
-- explain what the coursework asked for and how to set up and use GitHub
-- understand how Markdown and LaTeX formatting work, and fix formatting mistakes (for example brackets and dollar signs in my formulas)
-- check my arithmetic and point out errors in my working
-- give feedback on my drafts, such as unclear sentences and missing parts
-- explain how to write Excel formulas and fix errors in them, and suggest how to lay out the spreadsheet
-- For Week 3, Claude helped me plan and write the spreadsheet.
+- explain the coursework, GitHub, Markdown/LaTeX and Excel
+- fix my formatting and formula errors
+- check my arithmetic and give feedback on my drafts
+- Week 3: give me a list of points for the Redington section, help typeset my exercise working in LaTeX, and help me plan and write the spreadsheet
+- Weeks 4 to 6: give me a cell layout and formulas for each spreadsheet (which I typed and built in Excel myself).
 
-I wrote the summaries, my example, the solved exercises myself.
+I wrote the summaries, my examples, the solved exercises and the spreadsheet explanations myself.
