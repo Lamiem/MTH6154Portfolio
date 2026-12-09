@@ -3,7 +3,8 @@
 [Back to contents](../README.md)
 
 ## Summary
-### 1.Interest Rates
+
+### 1. Interest Rates
 If we borrow or invest an amount P, at nominal interest r, after one year we pay the original plus interest which is $P + rP = P(1+r)$. However when interest is compounded n times per year, interest is charged at rate r/n, once every 1/nth of a year, which means after one year the amount grows to $P(1+\frac{r}{n})^n$. 
 
 The total amount owed or earned is higher when interest is compounded because interest is being charged on top of interest that has already been added. To compare interest rates with different compounding frequencies fairly, we use the effective interest rate which shows the actual percentage growth over a full year. 
@@ -53,7 +54,6 @@ From this, the effective interest rate over the period is given by:
 
 $$r_{eff}(t) = e^{t\bar{r}(t)} - 1$$
 
-
 ### 5. Inflation
 
 Inflation means prices go up across the board over time, so our cash doesn't stretch as far as it used to. We usually keep track of this by following the price changes of everyday goods we buy using an index like the Retail Price Index (RPI). If we let $r_{inf}$ be the annualised inflation rate, it means 1 pound today has the same purchasing power as $1 + r_{inf}$ pounds in a year. For example, at a 3% inflation rate, a £4 coffee today would cost £4.12 next year.
@@ -70,7 +70,6 @@ Furthermore, because the inflation rate is usually small (like 2% or 3%), we can
 
 $$r_a \approx r_{eff} - r_{inf}$$
 
-
 ## My example
 
 ### Savings account
@@ -78,17 +77,19 @@ Suppose I deposit £3,500 into a savings account offering a nominal interest rat
 
 I want to investigate how much the savings will grow, how the effective interest rate compares with the nominal rate, and how inflation affects the value of the savings.
 
-##Questions:**
+**Questions:**
 
 1. How much will I have in my account after 4 years?
 2. What is the effective annual interest rate?
 3. How much would I have if the interest was continuously compounded instead?
 4. If inflation is 3% per year, what is the real interest rate?
 
-## Solutions
+### Solutions
 
 **1) Amount after 4 years**
+
 Interest is compounded monthly so I use the formula:
+
 $$A = P\left(1+\frac{r}{n}\right)^{nT}$$
 
 So using the values:
@@ -97,7 +98,7 @@ $$A = 3500\left(1+\frac{0.05}{12}\right)^{12(4)}$$
 
 $$A = 3500(1.0041667)^{48}$$
 
-$$A = £4273.13$$
+$$A = 4273.13$$
 
 Therefore, after 4 years, my savings will grow to approximately £4,273.13.
 
@@ -111,9 +112,7 @@ Using the values:
 
 $$r_{eff} = \left(1+\frac{0.05}{12}\right)^{12} - 1$$
 
-$$r_{eff} = 0.05116$$
-
-$$r_{eff} = 5.1162\%$$
+$$r_{eff} = 0.051162$$
 
 The effective interest rate is approximately 5.1162%, which is slightly higher than the nominal rate of 5% because interest is added monthly.
 
@@ -129,7 +128,7 @@ $$A = 3500e^{0.05(4)}$$
 
 $$A = 3500e^{0.2}$$
 
-$$A = £4274.91$$
+$$A = 4274.91$$
 
 This is slightly higher than monthly compounding because interest builds up continuously.
 
@@ -144,8 +143,6 @@ where $r_{inf}$ is the inflation rate.
 So, substituting the values give me:
 
 $$r_a = \frac{0.0511619 - 0.03}{1 + 0.03} = 0.0205455$$
-
-$$r_a = 2.0546\%$$
 
 Therefore, after accounting for inflation, the real annual return on my savings is approximately 2.0546%.
 
@@ -163,27 +160,25 @@ $$r_{eff} = \left(1+\frac{r}{n}\right)^n -1$$
 
 The best deal is the one with the lowest effective interest rate, as it means paying the least total interest over a year.
 
-**Company A:** nominal rate $r = 23.4\% = 0.234$, compounded daily so $n = 365$.
+**Company A:** the nominal rate is 23.4%, so $r = 0.234$, compounded daily so $n = 365$.
 
-$$r_{eff,A} = \left(1+\frac{0.234}{365}\right)^{365} - 1\approx (1.000641)^{365} -1 = 0.263550 = 26.36\%$$
+$$r_{eff,A} = \left(1+\frac{0.234}{365}\right)^{365} - 1\approx (1.000641)^{365} -1 = 0.263550$$
 
-**Company B:** nominal rate $r = 23.5\% = 0.235$, compounded monthly so $n = 12$.
+**Company B:** the nominal rate is 23.5%, so $r = 0.235$, compounded monthly so $n = 12$
 
-$$r_{eff,B} = \left(1+\frac{0.235}{12}\right)^{12} - 1 \approx (1.019583)^{12} - 1 = 0.26204 = 26.20\%$$
+$$r_{eff,B} = \left(1+\frac{0.235}{12}\right)^{12} - 1 \approx (1.019583)^{12} - 1 = 0.26204$$
 
-**Company C:** nominal rate $r = 24.2\% = 0.242$, compounded annually so $n = 1$.
+**Company C:** the nominal rate is 24.2%, so $r = 0.242$, compounded annually so $n = 1$.
 
-$$r_{eff,C} = \left(1+\frac{0.242}{1}\right)^{1} - 1 = 0.24200 = 24.20\%$$
+$$r_{eff,C} = \left(1+\frac{0.242}{1}\right)^{1} - 1 = 0.24200$$
 
 **Conclusion:**
-
 
 | Company | Effective rate |
 |---|---|
 | A | 26.36% |
 | B | 26.20% |
 | C | 24.20% |
-
 
 Therefore, company C offers the best deal because it has the lowest effective interest rate.
 
@@ -193,7 +188,7 @@ Therefore, company C offers the best deal because it has the lowest effective in
 
 **Solution:**
 
-The time is $T = 2026 - 1626 = 400$ years, the principal is $P = 24$ and the rate is $r = 5\% = 0.05$.
+The time is $T = 2026 - 1626 = 400$ years, the principal is $P = 24$ and the rate is 5%, so $r = 0.05$.
 
 **(a) Continuously compounded**
 
@@ -232,9 +227,7 @@ So the value is approximately 7.18 billion dollars.
 Compounding continuously gives a noticeably bigger total than annual compounding, showing how compounding more frequently makes a massive difference over long periods of time.
 
 
-
 ## Spreadsheet
-
 [My interest rate spreadsheet](../spreadsheets/01-InterestRates.xlsx)
 
 This spreadsheet compares how an initial sum of money grows over time under simple, compound, and continuous interest using my Week 1 example. The yellow cells are my inputs: a £3,500 principal, a 5% annual rate, 4 years, 12 compounding periods per year (monthly), and a 3% inflation rate.
