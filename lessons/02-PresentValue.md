@@ -22,7 +22,7 @@ It represents the present value of exactly one pound received $T$ years from now
 
 ### 3. Present value of a stream
 
-When you have a series of payments happening over multiple years, you cant just add up the face amounts. Instead, you find the present value of each individual payment and sum them all up.
+When you have a series of payments happening over multiple years, you can't just add up the face amounts. Instead, you find the present value of each individual payment and sum them all up.
 
 $$PV(\mathbf{a}) = \sum_{i=1}^n \frac{a_i}{(1+r)^i}$$
 
@@ -81,9 +81,9 @@ In general, solving for $r$ is difficult because it requires finding the roots o
 
 ### Small business equipment investment
 
-You spend £5,000 today on bakery equipment that pays you back £2,000 at the end of the first year and £4,000 at the end of the second year. The bank or market interest rate you could get elsewhere is 6% per year.
+I spend £5,000 today on bakery equipment that pays me back £2,000 at the end of the first year and £4,000 at the end of the second year. The bank or market interest rate I could get elsewhere is 6% per year.
 
-I want to find out if buying this equipment is actually worth it compared to putting your money in the market.
+I want to find out if buying this equipment is actually worth it compared to putting my money in the market.
 
 **Questions:**
 
@@ -92,7 +92,7 @@ I want to find out if buying this equipment is actually worth it compared to put
 3. What is the internal rate of return (IRR)?
 4. Is it a good investment compared to the market rate?
 
-## Solutions
+### Solutions
 
 **1) Present value of the returns**
 
@@ -102,7 +102,7 @@ $$PV(\mathbf{a}) = \sum_{i=1}^n \frac{a_i}{(1+r)^i}$$
 
 $$PV = \frac{2{,}000}{(1 + 0.06)^1} + \frac{4{,}000}{(1 + 0.06)^2} = \frac{2{,}000}{1.06} + \frac{4{,}000}{1.1236} = 1{,}886.79 + 3{,}559.99 = 5{,}446.78$$
 
-The present value of the returns is £5,446.78, meaning the future cash you get back is worth more today than the £5,000 you paid upfront.
+The present value of the returns is £5,446.78, meaning the future cash I get back is worth more today than my starting £5,000.
 
 **2) Rate of return and effective annual rate**
 
@@ -110,9 +110,9 @@ To measure the overall gain, I use the rate of return formula, and to turn it in
 
 $$R = \frac{P_{final} - P}{P} \quad \text{and} \quad r = \left(\frac{P_{final}}{P}\right)^{1/T} - 1$$
 
-$$R = \frac{(2{,}000 + 4{,}000) - 5{,}000}{5{,}000} = \frac{1{,}000}{5{,}000} = 0.20 \text{ (or 20\%)}$$
+$$R = \frac{(2{,}000 + 4{,}000) - 5{,}000}{5{,}000} = \frac{1{,}000}{5{,}000} = 0.20$$
 
-$$r = \left(\frac{6{,}000}{5{,}000}\right)^{1/2} - 1 = (1.2)^{0.5} - 1 \approx 1.0954 - 1 = 0.0954 \text{ (or 9.54\%)}$$
+$$r = \left(\frac{6{,}000}{5{,}000}\right)^{1/2} - 1 = (1.2)^{0.5} - 1 \approx 1.0954 - 1 = 0.0954$$
 
 The total rate of return is 20% over two years, which works out to an equivalent effective annual growth rate of 9.54%. This calculation treats the whole £6,000 as if it arrived at the end of year 2, which ignores that £2,000 arrives a year earlier, explaining why the true internal rate of return (11.65%) is higher than 9.54%.
 
@@ -124,7 +124,7 @@ $$P = \sum_{i=1}^n \frac{a_i}{(1+r)^{t_i}} \implies 5{,}000 = \frac{2{,}000}{1+r
 
 Setting $x = 1+r$, multiplying by $x^2$, and rearranging gives the quadratic equation $5x^2 - 2x - 4 = 0$. Solving for the positive root gives $x \approx 1.1165$, so $r = 1.1165 - 1 = 0.1165$.
 
-The internal rate of return is 11.65%, which is the exact discount rate that makes the present value of the payments equal your starting £5,000 cost.
+The internal rate of return is 11.65%, which is the exact discount rate that makes the present value of the payments equal my starting £5,000 cost.
 
 **4) Investment decision**
 
@@ -141,11 +141,11 @@ Since the internal rate of return beats the 6% market rate, buying the equipment
 - Company A offers you a salary of £65,000 at the end of the first year, £75,000 at the end of the second year, and £115,000 at the end of your final year.
 - Company B offers you a signing bonus of £15,000 when you start the job, and then a constant salary of £79,000 at the end of each of the three years.
 
-- By comparing the present values of the pay packages, determine which company offers the better deal if the interest rate is 3.75% and is compounded (i) annually, (ii) continuously.
+By comparing the present values of the pay packages, determine which company offers the better deal if the interest rate is 3.75% and is compounded (i) annually, (ii) continuously.
 
 **Solution:**
 
-The term is $T = 3$ years and the interest rate is $r = 3.75\% = 0.0375$.
+The term is $T = 3$ years and the interest rate is 3.75%, so $r = 0.0375$.
 
 **(i) Compounded annually**
 
@@ -212,11 +212,11 @@ Continuous compounding at a nominal 3.75% produces a higher effective rate (abou
 
 ### Exercise 4 (Week 2 exercise sheet): Perpetuity
 
-**Question:** A perpetuity pays £2,500 every year. The effective annual interest rate is 4%. Calculate its present value if: (a) the first payment is in one years time, (b) the first payment is today, (c) the first payment is in 10 years' time.
+**Question:** A perpetuity pays £2,500 every year. The effective annual interest rate is 4%. Calculate its present value if: (a) the first payment is in one year's time, (b) the first payment is today, (c) the first payment is in 10 years' time.
 
 **Solution:**
 
-The annual payment is $a = 2{,}500$ and the effective annual interest rate is $r = 4\% = 0.04$.
+The annual payment is $a = 2{,}500$ and the effective annual interest rate is 4%, so $r = 0.04$.
 
 **(a) First payment in one year's time**
 
@@ -265,8 +265,3 @@ My spreadsheet works out the present value of returns, net present value, and in
 My green output cells show a present value of returns of £5,446.78, a net present value (NPV) of £446.78, and an internal rate of return (IRR) of 11.65%. Because my IRR of 11.65% is higher than the 6% market interest rate (and my NPV is positive), the decision cell shows "Good investment". The check block compares the rounded PV of returns to my £5,446.78 example answer and shows "OK" when the difference is 0.
 
 Below the outputs, the table and chart plot the NPV as the interest rate rises from 0% to 20%. Looking at the chart, I can see that my NPV falls as the interest rate increases, crossing £0 at about 11.65% (the internal rate of return). One limitation is that the cash flow table is fixed for 5 years, so adding cash flows beyond Year 5 would mean inserting rows and updating the formulas manually.
-
-Below the outputs, the table and chart plot the NPV as the interest rate rises from 0% to 20%. Looking at the chart, I can see that my NPV falls as the interest rate increases, crossing £0 right at the 11.65% internal rate of return. One limitation is that the cash flow table is fixed for 5 years, so adding cash flows beyond Year 5 would mean inserting rows and updating the formulas manually.
-
-
-
